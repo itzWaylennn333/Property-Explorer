@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Build
+/dist
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# Firebase service account key
+firebase-service-account.json
+**/firebase-service-account*.json
